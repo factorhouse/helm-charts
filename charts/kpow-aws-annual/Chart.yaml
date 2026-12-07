@@ -2,7 +2,7 @@ apiVersion: v2
 name: kpow-aws-annual
 description: Run Kpow Annual from the AWS Marketplace in Kubernetes
 type: application
-version: 1.0.85
+version: 1.0.86
 appVersion: "97.2"
 keywords:
   - kafka
