@@ -2,8 +2,8 @@ apiVersion: v2
 name: kpow
 description: Run Kpow for Apache Kafka in Kubernetes
 type: application
-version: 1.0.88
-appVersion: "97.1"
+version: 1.0.89
+appVersion: "97.2"
 keywords:
   - kafka
   - kafka-ui

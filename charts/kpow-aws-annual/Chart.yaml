@@ -1,9 +1,9 @@
 apiVersion: v2
-name: aws-annual-chart
+name: kpow-aws-annual
 description: Run Kpow Annual from the AWS Marketplace in Kubernetes
 type: application
-version: 1.0.84
-appVersion: "97.1"
+version: 1.0.85
+appVersion: "97.2"
 keywords:
   - kafka
   - kafka-ui
