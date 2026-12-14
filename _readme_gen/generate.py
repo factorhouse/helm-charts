@@ -24,24 +24,6 @@ README_CONFIG = {
             "output": BASE_DIR / f"../{CHART_FOLDER}/kpow-aws-hourly/README.md",
         },
     ],
-    "flex": [
-        {
-            "template": BASE_DIR / "flex" / "templates/flex.template.md",
-            "output": BASE_DIR / f"../{CHART_FOLDER}/flex/README.md",
-        },
-        {
-            "template": BASE_DIR / "flex" / "templates/flex-ce.template.md",
-            "output": BASE_DIR / f"../{CHART_FOLDER}/flex-ce/README.md",
-        },
-        # {
-        #     "template": BASE_DIR / "flex" / "templates/flex-aws-annual.template.md",
-        #     "output": BASE_DIR / f"../{CHART_FOLDER}/flex-aws-annual/README.md",
-        # },
-        # {
-        #     "template": BASE_DIR / "flex" / "templates/flex-aws-hourly.template.md",
-        #     "output": BASE_DIR / f"../{CHART_FOLDER}/flex-aws-hourly/README.md",
-        # },
-    ],
     "platform": [
         {
             "template": BASE_DIR / "platform" / "templates/platform.template.md",

@@ -20,12 +20,6 @@ _readme_gen/
 ├── README.md               # This file
 ├── generate.py             # The master Python script
 │
-├── flex/                   # Source files for the "flex" product
-│   ├── _partials/          # Reusable Markdown snippets for flex
-│   │   └── _... .md
-│   └── templates/          # Master templates for each flex README
-│       └── flex.template.md
-│
 └── kpow/                   # Source files for the "kpow" product
     ├── _partials/          # Reusable Markdown snippets for kpow
     │   └── _... .md
@@ -41,7 +35,7 @@ The script can be run from the command line to generate READMEs for a specific p
 
 ### Generating READMEs for a Specific Product
 
-Provide the product name (`kpow`, `flex`, etc.) as an argument to the script. This is useful for local development when you are only working on one product.
+Provide the product name (`kpow`, `platform`, etc.) as an argument to the script. This is useful for local development when you are only working on one product.
 
 **Syntax:**
 
@@ -54,9 +48,6 @@ python generate.py <product_name>
 ```bash
 # Generate all READMEs for Kpow
 python generate.py kpow
-
-# Generate all READMEs for Flex
-python generate.py flex
 ```
 
 ### Generating All READMEs
